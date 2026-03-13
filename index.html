@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumière Jewelry</title>
+    <link rel="icon" type="image/jpeg" href="images/logo.jpg">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpg" alt="Lumière Jewelry" class="logo-img">
+            </a>
+
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#featured">Collections</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-icons">
+                <a href="#" aria-label="Search"><i class="fas fa-search"></i></a>
+                <a href="#" aria-label="Cart"><i class="fas fa-shopping-bag"></i></a>
+                <button class="mobile-menu-btn" aria-label="Toggle Menu"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Elegance in Every Detail</h1>
+            <p>Discover our exclusive collection of handcrafted luxury jewelry.</p>
+            <a href="collections.html" class="btn btn-primary">Explore Collection</a>
+        </div>
+
+        <div class="circle1"></div>
+        <div class="circle2"></div>
+    </section>
+
+    <!-- Featured Collections -->
+    <section class="section featured-collections" id="featured">
+        <div class="container">
+            <h2 class="section-title">Featured Collections</h2>
+            <div class="featured-grid">
+                <article class="collection-card">
+                    <img src="images/jewel3.jpg" alt="Rings Collection">
+                    <div class="collection-overlay">
+                        <h3>Rings</h3>
+                        <a href="collections.html" class="btn-link">Shop Now</a>
+                    </div>
+                </article>
+                <article class="collection-card">
+                    <img src="images/jewel1.jpg" alt="Necklaces Collection">
+                    <div class="collection-overlay">
+                        <h3>Necklaces</h3>
+                        <a href="collections.html" class="btn-link">Shop Now</a>
+                    </div>
+                </article>
+                <article class="collection-card">
+                    <img src="images/jewel6.jpg" alt="Earrings Collection">
+                    <div class="collection-overlay">
+                        <h3>Earrings</h3>
+                        <a href="collections.html" class="btn-link">Shop Now</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Pieces / Product Cards -->
+    <section class="section signature-pieces">
+        <div class="container">
+            <h2 class="section-title">Signature Pieces</h2>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/ring.jpg" alt="Golden Sunrise Ring">
+                        <span class="badge">New</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Golden Sunrise Ring</h3>
+                        <p class="price">$1,250</p>
+                        <a href="product.html" class="btn btn-outline">View Details</a>
+                    </div>
+                </article>
+                <!-- Product 2 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/necklace.jpg" alt="Diamond Eternity Necklace">
+                    </div>
+                    <div class="product-info">
+                        <h3>Eternity Necklace</h3>
+                        <p class="price">$3,400</p>
+                        <a href="product.html" class="btn btn-outline">View Details</a>
+                    </div>
+                </article>
+                <!-- Product 3 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/peral.jpg" alt="Pearl Drop Earrings">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pearl Drop Earrings</h3>
+                        <p class="price">$890</p>
+                        <a href="product.html" class="btn btn-outline">View Details</a>
+                    </div>
+                </article>
+                <!-- Product 4 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/bracelet.jpg" alt="Sapphire Royal Bracelet">
+                    </div>
+                    <div class="product-info">
+                        <h3>Royal Bracelet</h3>
+                        <p class="price">$2,100</p>
+                        <a href="product.html" class="btn btn-outline">View Details</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Highlights -->
+    <section class="features">
+        <div class="container features-grid">
+            <div class="feature-item">
+                <i class="fas fa-gem"></i>
+                <h3>Exquisite Craftsmanship</h3>
+                <p>Handcrafted by master jewelers with attention to every detail.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-certificat"></i>
+                <!-- Typo fix: certificate but using check for now or specific icon -->
+                <i class="fas fa-check-circle"></i>
+                <h3>Certified Authenticity</h3>
+                <p>Every piece comes with a certificate of authenticity.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-shipping-fast"></i>
+                <h3>Secure Shipping</h3>
+                <p>Insured and tracked shipping for your peace of mind.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter" id="about">
+        <div class="container">
+            <h2>Join the Lumière Circle</h2>
+            <p>Subscribe for exclusive updates, early access, and special offers.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your Email Address" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Lumière</h3>
+                <p>Timeless elegance for the modern soul.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="collections.html">Collections</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="#">Journal</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>Email: contact@lumiere.com</p>
+                <p>Phone: +1 (555) 123-4567</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lumière Jewelry. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
